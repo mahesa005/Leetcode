@@ -19,6 +19,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | ------- |
 | [0001-two-sum](https://github.com/mahesa005/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/mahesa005/Leetcode/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/mahesa005/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mahesa005/Leetcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/mahesa005/Leetcode/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/mahesa005/Leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -74,6 +75,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mahesa005/Leetcode/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/mahesa005/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mahesa005/Leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/mahesa005/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/mahesa005/Leetcode/tree/master/0125-valid-palindrome) |
