@@ -4,8 +4,7 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
         length = len(nums)
-        steps = k % length if k > length else k
-        print(steps)
+        steps = k % length
         # cut off at lastIdx - steps
         right_side = nums[0:(length - steps)]
         left_side = nums[(length - steps):length]
