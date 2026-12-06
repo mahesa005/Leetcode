@@ -6,6 +6,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/mahesa005/Leetcode/tree/master/0189-rotate-array) |
 | [0412-fizz-buzz](https://github.com/mahesa005/Leetcode/tree/master/0412-fizz-buzz) |
 | [1013-fibonacci-number](https://github.com/mahesa005/Leetcode/tree/master/1013-fibonacci-number) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mahesa005/Leetcode/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
@@ -28,6 +29,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mahesa005/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/mahesa005/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mahesa005/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/mahesa005/Leetcode/tree/master/0189-rotate-array) |
 | [0704-binary-search](https://github.com/mahesa005/Leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/mahesa005/Leetcode/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/mahesa005/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -85,6 +87,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | [0088-merge-sorted-array](https://github.com/mahesa005/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/mahesa005/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mahesa005/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/mahesa005/Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/mahesa005/Leetcode/tree/master/0344-reverse-string) |
 | [0908-middle-of-the-linked-list](https://github.com/mahesa005/Leetcode/tree/master/0908-middle-of-the-linked-list) |
 ## Stack
