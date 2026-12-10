@@ -65,6 +65,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | [0151-reverse-words-in-a-string](https://github.com/mahesa005/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/mahesa005/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/mahesa005/Leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/mahesa005/Leetcode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/mahesa005/Leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -92,6 +93,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mahesa005/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/mahesa005/Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/mahesa005/Leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/mahesa005/Leetcode/tree/master/0392-is-subsequence) |
 | [0908-middle-of-the-linked-list](https://github.com/mahesa005/Leetcode/tree/master/0908-middle-of-the-linked-list) |
 ## Stack
 |  |
@@ -150,6 +152,7 @@ All problems i've solved on Leetcode! - Created using [LeetHub v2](https://githu
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mahesa005/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mahesa005/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0392-is-subsequence](https://github.com/mahesa005/Leetcode/tree/master/0392-is-subsequence) |
 | [1013-fibonacci-number](https://github.com/mahesa005/Leetcode/tree/master/1013-fibonacci-number) |
 ## Memoization
 |  |
